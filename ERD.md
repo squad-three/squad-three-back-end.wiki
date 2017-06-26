@@ -1,0 +1,1 @@
+![Enterprise Relationship Diagram](https://github.com/squad-three/squad-three-back-end/blob/development/assets/images/ERD.png)
