@@ -1,7 +1,9 @@
 ## Public Front End
 (Instructions to come)
 
-## Public Back End
+## Deploy Changes To Public Back End
+
+The public back end of our app is hosted on Heroku and can be seen at: https://enigmatic-beyond-36967.herokuapp.com/. Below are instructions on deploying changes from the master branch of the back-end repo to Heroku. 
 
 1. Start a terminal window.
 2. cd into the directory you use for the back end repo
