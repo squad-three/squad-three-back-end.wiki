@@ -1,7 +1,7 @@
-Public Front End
+##Public Front End
 (Instructions to come)
 
-Public Back End
+##Public Back End
 
 1. Start a terminal window.
 2. cd into the directory you use for the back end repo
