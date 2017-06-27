@@ -18,5 +18,5 @@ The public back end of our app is hosted on Heroku and can be seen at: https://e
 5. At the command line, run: `git push heroku master`
 6. Visit https://enigmatic-beyond-36967.herokuapp.com/ (you can also get here by typing `heroku open` at the command line in the root of your back-end directory
 7. To see logs, visit https://dashboard.heroku.com/apps/enigmatic-beyond-36967/logs
-8. To access the mongodb instance associated with your heroku instance, log into Heroku and at the dashboard click on mLab. This will bring you to a web console for the associated MongoDB instance. 
+8. To access the mongodb instance associated with your heroku instance, log into Heroku and at the dashboard click on mLab. This will bring you to a web console for the associated MongoDB instance.
 9. For other Heroku details, including how to set up a new Heroku instance for a Node.js app, visit: https://git.generalassemb.ly/lisawilliams/express-api-deployment-guide
