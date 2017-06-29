@@ -18,3 +18,11 @@ _Notes:_
 ## Bucket list API
 
 Inasmuch as the front end relies on the [DataTables](https://www.datatables.net) kit, our API to the server mirrors, to the extent practical, the API for DataTables. This approach simplifies front end code handoffs between DataTables and the back end.
+| Function        | Verb   | URI Pattern            | Controller#Action |
+|-----------------|--------|------------------------|-------------------|
+GET    | `/buckets`               | `buckets#index`     |
+| POST   | `/bucket`               | `bucket#create`    |
+| GET    | `/bucket/:id`           | `bucket#show`      |
+| PATCH  | `/bucket/:id`           | `bucket#update`    |
+| DELETE    | `/bucket/:id`     | `bucket#destroy`     |
+
