@@ -24,5 +24,5 @@ The user wants to keep her bucket list private, because privacy is important to 
 * Users want to sort their bucket list items by cost
 * Users want to sort their bucket list items by duration
 * Users want to mark a bucket list item as accomplished
-* Users want to sort their bucket list items by time range
-* Users want to select items to do during the next 12 months, and see if the selected items fit within their 12-month cost & time budget.
+* (stretch) Users want to sort their bucket list items by time range
+* (stretch) Users want to select items to do during the next 12 months, and see if the selected items fit within their 12-month cost & time budget.
