@@ -20,9 +20,9 @@ _Notes:_
 Inasmuch as the front end relies on the [DataTables](https://www.datatables.net) kit, our API to the server mirrors, to the extent practical, the API for DataTables. This approach simplifies front end code handoffs between DataTables and the back end.
 | Function        | Verb   | URI Pattern            | Controller#Action |
 |-----------------|--------|------------------------|-------------------|
-[show all items] | GET    | `/buckets`               | `buckets#index`     |
-[add item] | POST   | `/bucket`               | `bucket#create`    |
-[show all items] | GET    | `/bucket/:id`           | `bucket#show`      |
-[update item] | PATCH  | `/bucket/:id`           | `bucket#update`    |
-[delete item] | DELETE    | `/bucket/:id`     | `bucket#destroy`     |
+|[show all items] | GET    | `/buckets`               | `buckets#index`     |
+|[add item] | POST   | `/bucket`               | `bucket#create`    |
+|[show all items] | GET    | `/bucket/:id`           | `bucket#show`      |
+|[update item] | PATCH  | `/bucket/:id`           | `bucket#update`    |
+|[delete item] | DELETE    | `/bucket/:id`     | `bucket#destroy`     |
 
